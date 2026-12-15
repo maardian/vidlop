@@ -72,6 +72,14 @@
                 android:text="menit (manual)" />
         </LinearLayout>
 
+        <CheckBox
+            android:id="@+id/cbFast"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:checked="true"
+            android:text="Mode cepat (tanpa render ulang)" />
+
         <ProgressBar
             android:id="@+id/bar"
             style="?android:attr/progressBarStyleHorizontal"
